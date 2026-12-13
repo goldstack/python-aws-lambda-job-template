@@ -2,8 +2,8 @@
   "remoteState": [
     {
       "user": "goldstack-dev",
-      "terraformStateBucket": "goldstack-tfstate-217db5cb4b221c600f450735eee5c8038dfb77d0",
-      "terraformStateDynamoDBTable": "goldstack-tfstate-217db5cb4b221c600f450735eee5c8038dfb77d0-lock"
+      "terraformStateBucket": "goldstack-tfstate-c1ea2c974dcdc13bd690601a700802066d71dde2",
+      "terraformStateDynamoDBTable": "goldstack-tfstate-c1ea2c974dcdc13bd690601a700802066d71dde2-lock"
     }
   ]
 }
