@@ -1353,9 +1353,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-lambda-cli@npm:0.1.97":
-  version: 0.1.97
-  resolution: "@goldstack/template-lambda-cli@npm:0.1.97"
+"@goldstack/template-lambda-cli@npm:0.1.98":
+  version: 0.1.98
+  resolution: "@goldstack/template-lambda-cli@npm:0.1.98"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1366,25 +1366,25 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-lambda-cli: ./bin/template
-  checksum: 10/49f0c88c9614ca2c9aeab2a51d03ad0cce65b626f07fb9f2f204cc246679a0eda7f252f2855555817852c594db185a3b46195713bbb47f3d30c9110f25bb2383
+  checksum: 10/747d4473c1c01cf41bb073bbb2c7d0b30a1ddccfc38948b62cdb4e739bb9c90300364bf83507c14a09b07ee5531979ea3d3faafd4a2673e6051e7b9a9693a4f5
   languageName: node
   linkType: hard
 
-"@goldstack/template-lambda-trigger-cli@npm:0.1.102":
-  version: 0.1.102
-  resolution: "@goldstack/template-lambda-trigger-cli@npm:0.1.102"
+"@goldstack/template-lambda-trigger-cli@npm:0.1.103":
+  version: 0.1.103
+  resolution: "@goldstack/template-lambda-trigger-cli@npm:0.1.103"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-lambda-cli": "npm:0.1.97"
-    "@goldstack/template-sqs": "npm:0.1.89"
+    "@goldstack/template-lambda-cli": "npm:0.1.98"
+    "@goldstack/template-sqs": "npm:0.1.90"
     "@goldstack/utils-aws-lambda": "npm:0.3.99"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-config": "npm:0.4.54"
@@ -1392,20 +1392,20 @@ __metadata:
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-template": "npm:0.4.55"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-lambda-http-cli: ./bin/template
-  checksum: 10/0c22f8ef00065cc0f38c3a7babd9d9d8e5abd21d95e7ef64e5ddcd1610b4e11e261d6eb99b90c1ad6dbf9acb271721ed91e5f4c3781cdc1f4d1c14fae94bcd02
+  checksum: 10/c2d8ddd1e68856e84e28f44b314b8352453023fa42d75571a38b5d06c07026a7668343293da3b457689cfafc64f0fa1bd23b5a6246362d3be61feacc67ad2d77
   languageName: node
   linkType: hard
 
-"@goldstack/template-sqs@npm:0.1.89":
-  version: 0.1.89
-  resolution: "@goldstack/template-sqs@npm:0.1.89"
+"@goldstack/template-sqs@npm:0.1.90":
+  version: 0.1.90
+  resolution: "@goldstack/template-sqs@npm:0.1.90"
   dependencies:
     "@aws-sdk/client-sqs": "npm:^3.1175.0"
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
@@ -1417,11 +1417,11 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     aws-sdk-client-mock: "npm:^4.1.0"
     uuid: "npm:11"
-  checksum: 10/258eb469087f9abbdab72f2464fe37e5c574c88b14b13d1e406b7cad42f879cdb4b179b4aa77badfdafb2438098c77655bf2b43ec2c40328ca9eb65d1c9d6ed5
+  checksum: 10/167c49b15ee1e7531dc387c148b12ca1b94058087c7feb03d6b4bddcb7f8916d6713752ce8b1c20ba53aafa6128089dbb688aff86167903bd05bfc31d38044a9
   languageName: node
   linkType: hard
 
@@ -1565,9 +1565,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1578,14 +1578,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1597,7 +1597,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -5726,7 +5726,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lambda-python-job-1@workspace:packages/lambda-python-job-1"
   dependencies:
-    "@goldstack/template-lambda-trigger-cli": "npm:0.1.102"
+    "@goldstack/template-lambda-trigger-cli": "npm:0.1.103"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
