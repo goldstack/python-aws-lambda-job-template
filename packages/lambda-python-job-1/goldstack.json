@@ -10,9 +10,9 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "lambdaName": "goldstack-ci-test-lambda-python-job-1797946606938"
+        "lambdaName": "goldstack-ci-test-lambda-python-job-1798030556718"
       },
-      "tfStateKey": "lambda-python-job-1-prod-318cb6f134dd48823f40.tfstate"
+      "tfStateKey": "lambda-python-job-1-prod-3c078ec2d8fd60e857cb.tfstate"
     }
   ]
 }
